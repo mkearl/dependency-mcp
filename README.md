@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that analyzes codebases to generate dependency graphs and architectural insights. This server helps understand code structure, dependencies, and architectural patterns across multiple programming languages.
 
+<a href="https://glama.ai/mcp/servers/@mkearl/dependency-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@mkearl/dependency-mcp/badge" alt="DependencyServer MCP server" />
+</a>
+
 ## Features
 
 - **Multi-Language Support**: Analyzes dependencies in TypeScript, JavaScript, C#, Python, and more
